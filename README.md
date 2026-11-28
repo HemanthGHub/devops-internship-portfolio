@@ -18,6 +18,9 @@ during my internship at [company/institute name].
 | Messaging | SNS |
 | AI / Chatbot | Amazon Lex |
 
+## Hands-on Tasks
+- [WordPress on Amazon Lightsail](01-aws/wordpress-lightsail/README.md)
+  
 ## Contact
 - Email: hemanthj1095@gmail.com
 - LinkedIn: https://www.linkedin.com/in/hemanthj10/
