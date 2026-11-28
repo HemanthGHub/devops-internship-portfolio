@@ -36,7 +36,9 @@ Target Group, Auto Scaling, CloudWatch, SNS
 ## Problem and Fix
 **Problem:** The Auto Scaling setup showed no instance type and asked
 for instance requirements.
+
 **Cause:** The launch template did not include an instance type.
+
 **Fix:** Created a new template version with the instance type and
 selected the latest version.
 
@@ -52,3 +54,28 @@ HTTP; a production website should use HTTPS.
 - How SNS sends email alerts
 
 ## Screenshots
+
+### 1. Project Setup
+![VPC resource map](01-vpc.jpeg)
+![Security groups](02-security-groups.jpeg)
+![Launch template](03-launch-template.jpeg)
+![User data script](04-user-data.jpeg)
+
+### 2. Deployment
+![Healthy targets](05-healthy-targets.jpeg)
+![Auto Scaling Group](06-auto-scaling-group.jpeg)
+
+### 3. Load Balancing
+![Server 1](07-server-1.png)
+![Server 2](08-server-2.png)
+
+### 4. Alerts Setup
+![SNS subscription](09-sns-confirmed.jpeg)
+![Auto Scaling notifications](10-asg-notifications.jpeg)
+![CloudWatch alarm](11-cloudwatch-alarm.jpeg)
+
+### 5. Server Replacement Test
+![Replacement activity](12-replacement-activity.jpeg)
+![Targets recovered](13-targets-recovered.jpeg)
+![New server](14-new-server.jpeg)
+![Email alert](15-email-alert.jpeg)
