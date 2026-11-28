@@ -21,7 +21,7 @@ Amazon Lightsail, WordPress
 ## Screenshots
 
 ### Plan Selection
-![Plan selection](01-plan.png)
+![Plan selection](01-plan.jpeg)
 
 ### Running Instance
 ![Running instance](02-running.png)
