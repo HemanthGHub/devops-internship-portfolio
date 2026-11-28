@@ -20,6 +20,7 @@ during my internship at [company/institute name].
 
 ## Hands-on Tasks
 - [WordPress on Amazon Lightsail](01-aws/wordpress-lightsail/README.md)
+- [Highly Available Web Application on AWS](01-aws/highly-available-web-app/README.md) - Load balancing, Auto Scaling and email alerts
   
 ## Contact
 - Email: hemanthj1095@gmail.com
