@@ -48,3 +48,6 @@ during my internship.
 
 #### Docker
 - [Live Code Changes with Docker Compose](02-devops/docker-compose-bind-mounts/README.md)
+
+#### Git / GitHub
+- [Git and GitHub Workflow: Python Calculator](02-devops/git-github-workflow/README.md)
