@@ -33,13 +33,13 @@ during my internship.
 ### Tools and Concepts
 | Category | Tools / Concepts |
 |----------|------------------|
-| VCS / DVCS and CI | Git, GitHub, GitHub Actions, Repository, Commit, Branch, Merge, Pull Request |
-| Configuration Management | Ansible (Inventory, Playbooks, Modules, Variables, Handlers, Roles, Vault) |
+| Version Control and CI | Git (DVCS), GitHub, GitHub Actions, Repository, Commit, Branch, Merge, Pull Request |
+| Configuration Management | Ansible (Inventory, Playbooks, Modules, Variables, Handlers, Roles, Ansible Vault) |
 | Containerization | Docker (Dockerfile, Images, Containers, Docker Hub, Volumes, Bind Mounts, Networks, Docker Compose) |
 | Container Orchestration | Kubernetes (Cluster, Nodes, Pods, ReplicaSets, Deployments, Services, ConfigMaps, Secrets, Namespaces) |
 | CI/CD | Jenkins (Jobs, Pipelines, Jenkinsfile, Agents, Plugins, Triggers, Credentials) |
 | Infrastructure as Code | Terraform (Providers, Resources, Variables, Outputs, State, Modules, Plan, Apply, Destroy) |
-| Monitoring | Prometheus (Exporters, Metrics, PromQL, Alertmanager), Grafana (Data Sources, Dashboards, Panels) |
+| Monitoring and Visualization | Prometheus (Exporters, Metrics, PromQL, Alertmanager), Grafana (Data Sources, Dashboards, Panels) |
 
 ### DevOps Tasks
 
