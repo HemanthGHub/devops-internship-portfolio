@@ -2,9 +2,13 @@
 
 ## About Me
 I'm Hemanth J. This portfolio shows my tasks and learning
-during my internship at [company/institute name].
+during my internship.
 
-## AWS Services and Concepts Learnt
+---
+
+## AWS
+
+### Services and Concepts Learnt
 | Category | Services / Concepts |
 |----------|---------------------|
 | Compute | EC2 (including Hibernate), Lightsail (WordPress), Auto Scaling Groups (ASG) |
@@ -18,11 +22,29 @@ during my internship at [company/institute name].
 | Messaging | SNS |
 | AI / Chatbot | Amazon Lex |
 
-## Hands-on Tasks
+### AWS Tasks
 - [WordPress on Amazon Lightsail](01-aws/wordpress-lightsail/README.md)
 - [Highly Available Web Application on AWS](01-aws/highly-available-web-app/README.md) - Load balancing, Auto Scaling and email alerts
+
+---
+
+## DevOps
+
+### Tools and Concepts
+| Category | Tools / Concepts |
+|----------|------------------|
+| VCS / DVCS and CI | Git, GitHub, GitHub Actions, Repository, Commit, Branch, Merge, Pull Request |
+| Configuration Management | Ansible (Inventory, Playbooks, Modules, Variables, Handlers, Roles, Vault) |
+| Containerization | Docker (Dockerfile, Images, Containers, Docker Hub, Volumes, Bind Mounts, Networks, Docker Compose) |
+| Container Orchestration | Kubernetes (Cluster, Nodes, Pods, ReplicaSets, Deployments, Services, ConfigMaps, Secrets, Namespaces) |
+| CI/CD | Jenkins (Jobs, Pipelines, Jenkinsfile, Agents, Plugins, Triggers, Credentials) |
+| Infrastructure as Code | Terraform (Providers, Resources, Variables, Outputs, State, Modules, Plan, Apply, Destroy) |
+| Monitoring | Prometheus (Exporters, Metrics, PromQL, Alertmanager), Grafana (Data Sources, Dashboards, Panels) |
+
+### DevOps Tasks
+
+#### Ansible
 - [Installing Google Chrome on EC2 with Ansible](02-devops/ansible-chrome-install/README.md)
-  
-## Contact
-- Email: hemanthj1095@gmail.com
-- LinkedIn: https://www.linkedin.com/in/hemanthj10/
+
+#### Docker
+- [Live Code Changes with Docker Compose](02-devops/docker-compose-bind-mounts/README.md)
