@@ -51,3 +51,22 @@ during my internship.
 
 #### Git / GitHub
 - [Git and GitHub Workflow: Python Calculator](02-devops/git-github-workflow/README.md)
+
+  
+---
+
+## Security (DevSecOps and Cyber Security)
+
+### Tools and Concepts
+| Category | Tools / Concepts |
+|----------|------------------|
+| Network Scanning | Nmap (Port Scanning, Service and Version Detection, OS Detection, NSE Scripts) |
+| Vulnerability Assessment | Burp Suite (Proxy, Repeater, Intruder), Acunetix (Web Vulnerability Scanning) |
+| DevSecOps | DAST with Burp Suite |
+| Penetration Testing | Metasploit Framework (msfconsole, Modules, Payloads) |
+| Traffic Analysis | Wireshark (Packet Capture, Display Filters) |
+
+### Security Tasks
+
+#### Nmap
+- [Windows 7 Vulnerability Assessment using Nmap](03-security/nmap-scan/README.md)
