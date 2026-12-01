@@ -61,7 +61,7 @@ during my internship.
 | Category | Tools / Concepts |
 |----------|------------------|
 | Network Scanning | Nmap (Port Scanning, Service and Version Detection, OS Detection, NSE Scripts) |
-| Vulnerability Assessment | Burp Suite (Proxy, Repeater, Intruder), Acunetix (Web Vulnerability Scanning) |
+| Vulnerability Assessment | Burp Suite (Proxy, HTTP History, Sequencer), Acunetix (Web Vulnerability Scanning) |
 | DevSecOps | DAST with Burp Suite |
 | Penetration Testing | Metasploit Framework (msfconsole, Modules, Payloads) |
 | Traffic Analysis | Wireshark (Packet Capture, Display Filters) |
@@ -70,3 +70,6 @@ during my internship.
 
 #### Nmap
 - [Windows 7 Vulnerability Assessment using Nmap](03-security/nmap-scan/README.md)
+
+#### DAST
+- [DAST Workflow using Burp Suite and Acunetix](03-security/dast-web-scan/README.md)
