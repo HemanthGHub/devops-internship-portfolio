@@ -5,5 +5,4 @@
 ### Nmap
 - [Windows 7 Vulnerability Assessment using Nmap](nmap-scan/README.md)
 
-#### DAST
-- [DAST Workflow using Burp Suite and Acunetix](03-security/dast-web-scan/README.md)
+- [DAST Workflow using Burp Suite and Acunetix](dast-web-scan/README.md)
